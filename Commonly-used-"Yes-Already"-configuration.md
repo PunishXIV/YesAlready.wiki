@@ -2,7 +2,8 @@ Enclosed, please find, an example of a configuration that can be copied to your 
 
 Please note, this is the highly opinionated and aggressive version. Disable unwanted "yes"s by right-clicking and disabling these in game or by holding shift.
 
-```{
+```
+{
   "$type": "YesAlready.YesAlreadyConfiguration, YesAlready",
   "Version": 1,
   "Enabled": true,
@@ -1994,4 +1995,5 @@ Please note, this is the highly opinionated and aggressive version. Disable unwa
   "InclusionShopRememberEnabled": false,
   "InclusionShopRememberCategory": 4,
   "InclusionShopRememberSubcategory": 1
-}```
+}
+```
